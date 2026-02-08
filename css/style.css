@@ -1,0 +1,139 @@
+/* Name: Gian-Luca Mocerino Macedo, Matrikelnummer: 35158 */
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgba(0, 60, 255, 0.205);
+    overflow-x: hidden; /* Hide horizontal scrollbar */
+    font-size: 1rem;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Horizontal zentrieren */
+    overflow-y: auto; /* Hide vertical scrollbar only at first box*/
+}
+
+input {
+    margin-top: 0.625rem; 
+}
+
+.active{
+    background-color: #f1f1f1;
+    color: black;
+    display: inline-block;
+    flex-direction: column;
+    align-items: center; /* Center content vertically */
+    justify-content: center;
+    text-align: left; /* Ensure text is left-aligned */
+    border-radius: 0.625rem;
+    box-shadow: 0 0 0.625rem 0 rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    margin: 3.125rem;
+    width: fit-content;
+    height: fit-content;
+    margin-bottom: 0px;
+}
+
+#startContent{
+    background-color: #f1f1f1;
+    text-align: center;
+    border-radius: 0.625rem;
+    margin: 1.25rem;
+    box-shadow: 0 0 0.625rem 0px rgba(0,0,0,0.2);
+    box-sizing: content-box;
+    position: relative; /* Ensure it stays above the background */
+    z-index: 1; /* Ensure it stays above the background */
+}
+#step1{
+    background-size: cover;
+    background-image: url(../img/hero-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100vw;
+    min-height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0; /* Ensure it stays behind the content */
+    font-family: inherit; /* Inherit font-family from body */
+    background-color: transparent; /* Override body background color */
+    padding: 2.5rem; /* Innerer Abstand */
+    margin: 0px; /* Kein äußerer Abstand, Bild ist auf der ganzen Seite */
+    box-shadow: none; /*Die Box soll auf der ersten Seite ausgeschaltet sein */
+}
+
+h1{
+    color: purple;
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0.3125rem;
+}
+button{
+    margin: 0.3125rem;
+    background-color: red;
+    color: white;
+    padding: 0.625rem 0.625rem;
+    border: none;
+    border-radius: 0.3125rem;
+    width: auto;
+    cursor: pointer;
+}
+
+*{
+    margin: 0.3125rem;
+}
+/* Für die Restnutzdauer */
+.card {
+    background: #fff;
+    border-radius: 0.3125rem;
+    box-shadow: 0 0.125rem 0.3125rem rgba(0, 0, 0, 0.1);
+    padding: 0.625rem;
+    text-align: left;
+    position: relative;
+    width: fit-content;
+    margin-left: 0.3125rem;
+  }
+
+  .card h3 {
+    font-size: 1.2em;
+    margin: 0 0 0.3125rem;
+    text-align: center;
+  }
+
+  .card p {
+    font-size: 0.9em;
+    margin: 0;
+    font-weight: bold;
+  }
+
+  .card .change {
+    font-size: 0.9em;
+    color: #28a745;
+  }
+
+  .card .change.down {
+    color: #dc3545;
+  }
+
+  .icon {
+    position: absolute;
+    top: 0px;
+    right: 0.3125rem;
+    font-size: 1.5em;
+    color: #ccc;
+  }
+#card1{
+    display: none;
+}
+
+#chartCanvas{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    
+}
+#zoom-container {
+  overflow: hidden;
+  cursor: grab;
+}
+
+
